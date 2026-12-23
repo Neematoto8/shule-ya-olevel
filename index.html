@@ -1,0 +1,365 @@
+from pathlib import Path
+
+html = r'''<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Chamaguha Secondary School is a government co-educational day secondary school in Chamaguha, Shinyanga Municipal Council, Tanzania." />
+  <title>Chamaguha Secondary School | Shinyanga, Tanzania</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ===== NAVIGATION BAR ===== -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-container">
+      <a href="#home" class="brand">
+        <div class="logo-placeholder" aria-label="Chamaguha Secondary School initials">CSS</div>
+        <div class="brand-text">
+          <span class="brand-name">CHAMAGUHA</span>
+          <span class="brand-sub">SECONDARY SCHOOL</span>
+        </div>
+      </a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="nav-links" id="navLinks">
+        <a href="#home" class="nav-link active">Home</a>
+        <a href="#about" class="nav-link">About Us</a>
+        <a href="#academics" class="nav-link">Academics</a>
+        <a href="#facilities" class="nav-link">Facilities</a>
+        <a href="#student-life" class="nav-link">Student Life</a>
+        <a href="#location" class="nav-link">Location</a>
+        <a href="#contact" class="nav-link btn-nav">Contact Us</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- ===== A. HOME / HERO SECTION ===== -->
+  <section id="home" class="hero">
+    <div class="container hero-content">
+      <p class="hero-tag">Welcome to</p>
+      <h1>CHAMAGUHA SECONDARY SCHOOL</h1>
+      <p class="hero-subtitle">
+        A government co-educational day secondary school in Shinyanga, Tanzania,
+        committed to learning, responsibility, discipline and the development of every student.
+      </p>
+      <p class="hero-subtitle"><strong>Proposed school motto:</strong> Knowledge, Discipline and Success.</p>
+      <div class="hero-buttons">
+        <a href="#about" class="btn btn-primary">Learn More</a>
+        <a href="#contact" class="btn btn-outline">Contact Us</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== B. ABOUT US ===== -->
+  <section id="about" class="section bg-white">
+    <div class="container">
+      <div class="section-header">
+        <h2>About Us</h2>
+        <div class="underline"></div>
+        <p>Our background, educational purpose, vision, mission and values.</p>
+      </div>
+      <div class="two-col">
+        <div>
+          <h3>School Background</h3>
+          <p>
+            <strong>Chamaguha Secondary School</strong> is a government-owned, co-educational
+            day secondary school located in Chamaguha Ward, Shinyanga Municipal Council,
+            Shinyanga Region, Tanzania. The school provides Ordinary Level secondary education
+            from Form One to Form Four and prepares learners for further education, responsible
+            citizenship and participation in community development.
+          </p>
+          <p>
+            Public school directories identify 2007 as the school's registration year.
+            Its registration number is <strong>S.2857</strong> and its NECTA examination
+            centre number is <strong>S3094</strong>.
+          </p>
+          <h3>Objectives</h3>
+          <ul class="styled-list">
+            <li>To provide quality education in accordance with the national curriculum.</li>
+            <li>To improve students' knowledge, practical skills, creativity and problem-solving abilities.</li>
+            <li>To promote discipline, integrity, respect, patriotism and self-reliance.</li>
+            <li>To prepare students for national examinations and further learning opportunities.</li>
+            <li>To encourage cooperation among students, teachers, parents and the community.</li>
+            <li>To create a safe, inclusive and supportive learning environment for all students.</li>
+          </ul>
+        </div>
+        <div class="stack-cards">
+          <div class="info-card">
+            <h4>Vision</h4>
+            <p>To become a school recognised for academic improvement, responsible behaviour and the development of knowledgeable, skilled and self-reliant young people.</p>
+          </div>
+          <div class="info-card">
+            <h4>Mission</h4>
+            <p>To provide inclusive and quality secondary education through effective teaching, continuous assessment, guidance, discipline and cooperation with parents and the community.</p>
+          </div>
+          <div class="info-card">
+            <h4>Core Values</h4>
+            <div class="values-tags">
+              <span>Discipline</span><span>Integrity</span><span>Hard Work</span>
+              <span>Respect</span><span>Responsibility</span><span>Teamwork</span>
+              <span>Equality</span><span>Excellence</span>
+            </div>
+          </div>
+        </div>
+      </div>
+      <p class="form-note"><strong>Editorial note:</strong> The vision, mission, objectives and motto above are proposed website wording, not verified official statements adopted by the school.</p>
+    </div>
+  </section>
+
+  <!-- ===== C. ACADEMICS ===== -->
+  <section id="academics" class="section bg-light">
+    <div class="container">
+      <div class="section-header">
+        <h2>Academics</h2>
+        <div class="underline"></div>
+        <p>Ordinary Level education for Form One to Form Four.</p>
+      </div>
+      <div class="cards-grid three-col">
+        <div class="simple-card">
+          <h3>O-Level Programme</h3>
+          <p>
+            The school offers the Ordinary Level secondary education programme (Form I–IV)
+            under Tanzania's national curriculum. Teaching and learning are supported by
+            classroom instruction, exercises, assignments, tests, revision and preparation
+            for national examinations.
+          </p>
+        </div>
+        <div class="simple-card">
+          <h3>Subjects Offered</h3>
+          <ul class="styled-list">
+            <li>Civics</li>
+            <li>History</li>
+            <li>Geography</li>
+            <li>Islamic Religious Education</li>
+            <li>Kiswahili</li>
+            <li>English Language</li>
+            <li>Literature in English</li>
+            <li>Physics</li>
+            <li>Chemistry</li>
+            <li>Biology</li>
+            <li>Basic Mathematics</li>
+            <li>Mathematics</li>
+            <li>Historia ya Tanzania na Maadili</li>
+            <li>Business Studies</li>
+          </ul>
+          <p class="form-note">Subject combinations and availability may depend on the applicable curriculum and class level.</p>
+        </div>
+        <div class="simple-card">
+          <h3>Academic Performance</h3>
+          <p>
+            Students are assessed through classroom exercises, tests, assignments and
+            national examinations. Teachers are encouraged to identify learning challenges
+            early and support students through revision and academic guidance.
+          </p>
+          <p>
+            In the 2025 CSEE results, the school recorded 121 candidates. The published
+            results summary reports 92.6% in Divisions I–IV. Students and parents should
+            consult NECTA for the official candidate-level results.
+          </p>
+          <p><a href="https://onlinesys.necta.go.tz/results/2025/csee/results/s3094.htm" target="_blank" rel="noopener">View 2025 CSEE results on NECTA</a></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== D. SCHOOL FACILITIES ===== -->
+  <section id="facilities" class="section bg-white">
+    <div class="container">
+      <div class="section-header">
+        <h2>School Facilities</h2>
+        <div class="underline"></div>
+        <p>Facilities and services that support teaching, learning and the school community.</p>
+      </div>
+      <div class="cards-grid three-col">
+        <div class="simple-card">
+          <h3>Classrooms</h3>
+          <p>Classroom learning spaces support lessons, group discussions, presentations, exercises and continuous assessment. The number and current condition of classrooms should be confirmed by the school administration.</p>
+        </div>
+        <div class="simple-card">
+          <h3>Library and Reading</h3>
+          <p>Reading and independent study are important parts of student development. Students should use available textbooks, reference materials and approved reading resources. The presence and size of a dedicated library require confirmation.</p>
+        </div>
+        <div class="simple-card">
+          <h3>Science Learning</h3>
+          <p>Science subjects include Biology, Chemistry and Physics. Practical learning should be conducted using available and properly supervised resources. The status of dedicated laboratories and equipment requires confirmation.</p>
+        </div>
+        <div class="simple-card">
+          <h3>ICT and Computer Studies</h3>
+          <p>Digital literacy helps learners develop computer skills and use information responsibly. The availability, equipment and operating status of a computer laboratory should be confirmed by the school.</p>
+        </div>
+        <div class="simple-card">
+          <h3>Administration and Staff</h3>
+          <p>School administration and teaching staff coordinate academic activities, student welfare, communication with parents and the daily running of the institution.</p>
+        </div>
+        <div class="simple-card">
+          <h3>Sports and Sanitation</h3>
+          <p>Physical activities, cleanliness, safe water and proper sanitation contribute to student health and wellbeing. Specific sports grounds and sanitation facilities should be checked with the school.</p>
+        </div>
+      </div>
+      <p class="form-note"><strong>Facility verification:</strong> These descriptions explain the functions of relevant school facilities. They do not confirm the number, availability or condition of a particular facility at the school.</p>
+    </div>
+  </section>
+
+  <!-- ===== E. STUDENT LIFE ===== -->
+  <section id="student-life" class="section bg-light">
+    <div class="container">
+      <div class="section-header">
+        <h2>Student Life</h2>
+        <div class="underline"></div>
+        <p>Encouraging participation, positive behaviour, leadership and personal development.</p>
+      </div>
+      <div class="cards-grid three-col">
+        <div class="simple-card">
+          <h3>Sports and Games</h3>
+          <p>Sports and games can help students develop teamwork, fitness, confidence and fair play. Suggested activities include football, netball, volleyball, athletics and other games according to available facilities and school programmes.</p>
+        </div>
+        <div class="simple-card">
+          <h3>Clubs and Societies</h3>
+          <p>Academic and social clubs can promote reading, debate, science, environmental awareness, creativity, health education and peer learning. The active clubs should be confirmed by the school.</p>
+        </div>
+        <div class="simple-card">
+          <h3>Discipline and Leadership</h3>
+          <p>Students are expected to respect school rules, teachers, fellow students and the wider community. Student leadership opportunities, such as class representatives and prefects, can develop responsibility and service.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== F. LOCATION ===== -->
+  <section id="location" class="section bg-white">
+    <div class="container">
+      <div class="section-header">
+        <h2>Location</h2>
+        <div class="underline"></div>
+        <p>Find Chamaguha Secondary School in Shinyanga Region, Tanzania.</p>
+      </div>
+      <div class="two-col">
+        <div>
+          <h3>Physical Address</h3>
+          <p><strong>Chamaguha Secondary School</strong><br>
+            Sanjo, Chamaguha Ward,<br>
+            Shinyanga Municipal Council,<br>
+            Shinyanga Region, Tanzania.
+          </p>
+          <p><strong>School type:</strong> Government, co-educational, day secondary school (Form I–IV).</p>
+          <h3>Directions</h3>
+          <p>
+            The school is located in Chamaguha Ward within Shinyanga Municipal Council.
+            Visitors travelling to the area can ask for directions to Chamaguha Secondary
+            School in Sanjo from local transport operators or residents. Confirm the exact
+            gate and route locally before travelling.
+          </p>
+          <p><a href="https://www.google.com/maps/search/?api=1&query=Chamaguha+Secondary+School%2C+Shinyanga%2C+Tanzania" target="_blank" rel="noopener">Open school location in Google Maps</a></p>
+        </div>
+        <div class="map-placeholder">
+          <p><strong>School Location</strong></p>
+          <p>Chamaguha, Shinyanga, Tanzania</p>
+          <p><a href="https://www.google.com/maps/search/?api=1&query=Chamaguha+Secondary+School%2C+Shinyanga%2C+Tanzania" target="_blank" rel="noopener">View map and directions</a></p>
+          <p class="form-note">A verified postal address and official school GPS pin were not available in the sources consulted.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== G. CONTACT US ===== -->
+  <section id="contact" class="section bg-light">
+    <div class="container">
+      <div class="section-header">
+        <h2>Contact Us</h2>
+        <div class="underline"></div>
+        <p>For admissions, school information and other enquiries, contact the school administration.</p>
+      </div>
+      <div class="two-col">
+        <div class="stack-cards">
+          <div class="info-card">
+            <h4>Telephone</h4>
+            <p>Contact the school office through the Shinyanga Municipal education administration to obtain the current official telephone number.</p>
+          </div>
+          <div class="info-card">
+            <h4>Official Email</h4>
+            <p>An official school email address was not verified. Please request the current email address directly from the school administration.</p>
+          </div>
+          <div class="info-card">
+            <h4>Postal Address</h4>
+            <p>Chamaguha Secondary School, Sanjo, Chamaguha Ward, Shinyanga Municipal Council, Shinyanga Region, Tanzania. P.O. Box: not verified.</p>
+          </div>
+          <div class="info-card">
+            <h4>Office Enquiries</h4>
+            <p>Visit the school administration during normal working days for admissions, academic information, student matters and official enquiries.</p>
+          </div>
+        </div>
+        <div class="contact-form-wrap">
+          <form id="contactForm" novalidate>
+            <div class="form-group">
+              <label for="name">Full Name</label>
+              <input type="text" id="name" placeholder="Enter your full name" required />
+            </div>
+            <div class="form-group">
+              <label for="email">Email Address</label>
+              <input type="email" id="email" placeholder="Enter your email" required />
+            </div>
+            <div class="form-group">
+              <label for="subject">Subject</label>
+              <input type="text" id="subject" placeholder="Reason for contacting" required />
+            </div>
+            <div class="form-group">
+              <label for="message">Message</label>
+              <textarea id="message" rows="4" placeholder="Write your message here..." required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary btn-block">Send Message</button>
+            <p class="form-note">
+              This website form is a front-end form. It validates information in the browser
+              but will not deliver messages until an email service or secure backend is connected.
+            </p>
+            <div id="formFeedback" class="form-feedback" aria-live="polite"></div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div>
+        <h3>CHAMAGUHA SECONDARY SCHOOL</h3>
+        <p>Government co-educational day secondary school providing Ordinary Level education in Chamaguha, Shinyanga.</p>
+        <p><strong>NECTA Centre No.:</strong> S3094</p>
+        <p><strong>Registration No.:</strong> S.2857</p>
+      </div>
+      <div>
+        <h4>Quick Links</h4>
+        <ul class="footer-links">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About Us</a></li>
+          <li><a href="#academics">Academics</a></li>
+          <li><a href="#facilities">Facilities</a></li>
+          <li><a href="#student-life">Student Life</a></li>
+          <li><a href="#contact">Contact Us</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Location</h4>
+        <p>Sanjo, Chamaguha Ward</p>
+        <p>Shinyanga Municipal Council</p>
+        <p>Shinyanga Region, Tanzania</p>
+        <p><a href="https://www.google.com/maps/search/?api=1&query=Chamaguha+Secondary+School%2C+Shinyanga%2C+Tanzania" target="_blank" rel="noopener">Find us on Google Maps</a></p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; <span id="currentYear"></span> Chamaguha Secondary School. All Rights Reserved.</p>
+    </div>
+  </footer>
+
+  <button id="backToTop" class="back-to-top" aria-label="Back to top">&#8679;</button>
+  <script src="script.js"></script>
+</body>
+</html>
+'''
+
+out = Path("/mnt/data/chamaguha_website_filled.html")
+out.write_text(html, encoding="utf-8")
+print(f"Created: {out}\nSize: {out.stat().st_size:,} bytes")
